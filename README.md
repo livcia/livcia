@@ -1,35 +1,61 @@
 [![MasterHead](https://i.imgur.com/pYIx0qO.jpeg)](https://i.imgur.com/pYIx0qO.jpeg)
 
-<h1 align="center">Hi 👋, I'm Oliwia Ankiewicz!</h1>
-<h3 align="center">“Knowing is not enough; we must apply. Wishing is not enough; we must do.” – Johann Wolfgang von Goethe</h3>
+<h1 align="center">Hi 👋, I'm Oliwia Ankiewicz! 🌸</h1>
+<h4 align="center">“Knowing is not enough; we must apply. Wishing is not enough; we must do.” – Johann Wolfgang von Goethe</h4>
 
-<img align="right" alt="Coding" width="400" src="https://i.pinimg.com/originals/e1/85/18/e18518c6d24257c6fb02e3c95a862d85.gif">
+<img align="right" alt="Coding" width="350" src="https://i.pinimg.com/originals/e1/85/18/e18518c6d24257c6fb02e3c95a862d85.gif">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=livcia&label=Profile%20views&color=0e75b6&style=flat" alt="livcia" /> </p>
-
-<p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
-
-- 🌱 I’m currently learning **.NET MAUI**
-
-- ❓ I am from **Poland!**
-
-- 📫 How to reach me **oliwiaankiewicz@gmail.com**
-
-- ⚡ **Never judge a book by its cover.**
-
-- 😎 Portfolio: https://livcia.github.io/p/
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/oliwia-ankiewicz" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="oliwia ankiewicz" height="30" width="40" /></a>
-<a href="https://stackoverflow.com/users/20718374" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="20718374" height="30" width="40" /></a> 
-<a href="https://instagram.com/elwusia" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="elwusia" height="30" width="40" /></a>
+<p align="left"> 
+  <img src="https://komarev.com/ghpvc/?username=livcia&label=Profile%20views&color=ffb6c1&style=flat" alt="livcia views" /> 
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a><p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" width="40" height="40"/> </a> <a href="https://www.blender.org/" target="_blank" rel="noreferrer"> <img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" alt="blender" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a>  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kotlinlang.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/> </a> <a href="https://mariadb.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/mariadb/mariadb-icon.svg" alt="mariadb" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://developer.apple.com/swift/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/swift/swift-original.svg" alt="swift" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a></p>
+### 👩‍💻 About Me
+- 🎓 I'm currently studying at the **Polish Naval Academy** (Akademia Marynarki Wojennej).
+- 🌱 I’m currently focusing on learning **C#** and **Blazor**.
+- 🎵 Outside of coding, I absolutely love **dancing, singing**, and everything related to **music**! ✨
+- 📍 I am from **Poland!** 🇵🇱
+- 📫 How to reach me: **[oliwiaankiewicz@gmail.com](mailto:oliwiaankiewicz@gmail.com)**
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=livcia&show_icons=true&locale=en&layout=compact" alt="livcia" /></p>
+<br/>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=livcia&show_icons=true&locale=en" alt="livcia" /></p>
+### 🛠️ Languages and Tools
+#### 💻 Programming Languages
+[![Languages](https://skillicons.dev/icons?i=cs,dotnet,c,cpp,java,py,php,js,kotlin,dart,lua,matlab)](https://skillicons.dev)
+#### 🌐 Web Development (Frontend & Backend)
+[![Web](https://skillicons.dev/icons?i=html,css,react,angular,bootstrap,spring,django,flask,express)](https://skillicons.dev)
+#### 🗄️ Databases & AI
+[![Data AI](https://skillicons.dev/icons?i=mongodb,sqlite,pytorch,sklearn,opencv)](https://skillicons.dev)
+#### 📱 Mobile & Game Development
+[![Mobile Gaming](https://skillicons.dev/icons?i=flutter,unity,godot,robloxstudio,androidstudio)](https://skillicons.dev)
+#### ⚙️ OS, DevOps & Tools
+[![Tools](https://skillicons.dev/icons?i=linux,windows,redhat,kali,git,github,gitlab,npm,postman,powershell,arduino,regex)](https://skillicons.dev)
+#### 📝 IDEs, Editors & Productivity
+[![Editors](https://skillicons.dev/icons?i=visualstudio,vscode,rider,idea,pycharm,clion,vim,neovim,obsidian,notion,md)](https://skillicons.dev)
+<br/>
+
+### 📊 GitHub Stats
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=livcia&show_icons=true&locale=en&title_color=f72585&icon_color=f72585&text_color=333333&hide_border=true&bg_color=fff0f5" alt="livcia stats" height="150"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=livcia&show_icons=true&locale=en&layout=compact&title_color=f72585&text_color=333333&hide_border=true&bg_color=fff0f5" alt="livcia langs" height="150"/>
+</p>
+
+<br/>
+
+### 🎀 Connect with me
+<p align="left">
+  <a href="https://www.linkedin.com/in/oliwia-ankiewicz/" target="_blank">
+  <img src="https://img.shields.io/badge/-LinkedIn-%23f72585.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://instagram.com/elwusia" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-f72585?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <a href="https://stackoverflow.com/users/20718374" target="_blank">
+    <img src="https://img.shields.io/badge/StackOverflow-f72585?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="StackOverflow" />
+  </a>
+  <a href="https://livcia.github.io/p/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-f72585?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  </a>
+</p>
+
+
 
