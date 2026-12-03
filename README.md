@@ -46,9 +46,6 @@
   <a href="https://www.linkedin.com/in/oliwia-ankiewicz/" target="_blank">
   <img src="https://img.shields.io/badge/-LinkedIn-%23f72585.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://instagram.com/elwusia" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-f72585?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
   <a href="https://stackoverflow.com/users/20718374" target="_blank">
     <img src="https://img.shields.io/badge/StackOverflow-f72585?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="StackOverflow" />
   </a>
